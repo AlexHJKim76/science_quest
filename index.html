@@ -1006,7 +1006,7 @@ function renderPlayerBar(){
 function renderVersionTag(){
   let el = $('#app-version');
   if(!el){
-    const host = $('#mini-info');
+    const host = $('#tap-hint') || $('#mini-info');   // 홈 화면 맨 아래(없으면 설정 화면 안)
     if(!host || !host.parentNode) return;
     el = document.createElement('p');
     el.id = 'app-version';
