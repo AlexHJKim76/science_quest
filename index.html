@@ -881,7 +881,7 @@ function renderHome(){
   const heroSub = $('#hero-sub');
   if(heroSub) heroSub.textContent = `${BANK.units.length}개 단원 · 레벨 ${levelN + 1}단계 · 문제 ${totalQ}개`;
   const tapHint = $('#tap-hint');
-  if(tapHint) tapHint.innerHTML = `레벨마다 ${perLevel}문제 중 ${passLine(perLevel)}문제 이상을 맞히면 다음 레벨이 열려요.<br>Lv.5를 만점으로 ${PERFECT_GOAL}번 통과하면 👑 끝판왕, 선물은 최대 ${GIFT_MAX}장!`;
+  if(tapHint) tapHint.innerHTML = `레벨마다 ${perLevel}문제 중 ${passLine(perLevel)}문제 이상을 맞히면 다음 레벨이 열려요.<br>Lv.5를 만점으로 ${PERFECT_GOAL}번 통과하면 👑 끝판왕, 끝판왕 만점마다 선물 1장(최대 ${GIFT_MAX}장)!`;
   const toggleDesc = $('#toggle-desc');
   if(toggleDesc) toggleDesc.textContent = `보통은 ${perLevel}문제 중 ${passLine(perLevel)}문제 이상을 맞혀야 다음 레벨이 열립니다. Lv.6 끝판왕까지 확인해 볼 때만 켜 두세요.`;
   const miniInfo = $('#mini-info');
